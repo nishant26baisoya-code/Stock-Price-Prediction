@@ -1,2 +1,2 @@
 # Stock-Price-Prediction
-Stock Price Prediction using Deep Learning | Built with Python, Pandas, NumPy, TensorFlow, Keras, and LSTM to analyze historical stock market data and predict future stock prices using time series forecasting.
+Stock Price Prediction using LSTM and GRU | Built with Python, TensorFlow, Keras, and yfinance to forecast stock closing prices using Min-Max scaling and sliding-window sequences; GRU outperformed LSTM with lower validation loss.
